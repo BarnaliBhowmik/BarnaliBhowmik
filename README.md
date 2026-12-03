@@ -52,14 +52,6 @@
 - **Artificial Intelligence Technologies Summer School 2026** — Ivan Franko National University of Lviv *(Jun–Jul 2026)*
 - **ML Summer School 2026** — Cohere *(Jul–Aug 2026)*
 
-## ⭐ Featured Projects
-
-| Project | Focus | Repository |
-|---|---|---|
-| 🧍 **POSTURE** | Human posture analysis and correction using computer vision | [View Project](https://github.com/BarnaliBhowmik/ML-Projects/tree/main/POSTURE) |
-| 🧠 **Brain Tumor MRI** | Deep learning for brain tumor detection and classification from MRI scans | [View Project](https://github.com/BarnaliBhowmik/Brain_Tumor_MRI) |
-| 🩺 **U-Net Carotid Artery Segmentation** | Medical image segmentation using a U-Net architecture | [View Project](https://github.com/BarnaliBhowmik/U-Net-Carotid-Artery-Segmentation) |
-
 ## 🎯 Current Focus
 
 - Strengthening machine learning experimentation and model evaluation.
